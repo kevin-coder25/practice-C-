@@ -14,3 +14,7 @@ Language: C++
 <h1>Concepts Covered:</h1> Basic I/O, Control Structures, Mathematical Logic, and Array Handling.
 <br>
 Compilation Instructions: > To run these programs, ensure you have a C++ compiler (like GCC or Clang) installed. Use the command: g++ filename.cpp -o output followed by ./output.
+<br>
+<h1>Installing the MinGW-w64 toolchain</h1>
+<br>
+Get the latest version of MinGW-w64 via MSYS2, which provides up-to-date native builds of GCC, MinGW-w64, and other helpful C++ tools and libraries. This will provide you with the necessary tools to compile your code, debug it, and configure it to work with IntelliSense. Click on this link and follow the tutorial "https://code.visualstudio.com/docs/cpp/config-mingw#_prerequisites".
